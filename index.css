@@ -1,0 +1,66 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(img/project-4.jpg) no-repeat center center/cover;
+}
+
+#container {
+    border: 1px solid green;
+    padding: 35px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 0 3px;
+    width: 450px;
+}
+#timer {
+    width: 100%;
+    font-size: 72px;
+    text-align: center;
+    margin: 0px auto;
+    padding: 10px;
+    max-width: fit-content;
+}
+
+#buttons {
+    margin: 0 10px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 9px;
+}
+
+button i {
+    font-size: 2rem;
+    padding: 10px 10px;
+    color: white;
+    width: 50px;
+}
+/* #startStopBtn{ */
+/* border: 1px solid red;
+    font-size: ;
+
+} */
+
+#play {
+    background-color: green;
+}
+
+#pause {
+    background-color: rgb(216, 102, 8);
+}
+
+#reset {
+    background-color: red;
+}
